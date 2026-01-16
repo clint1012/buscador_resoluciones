@@ -1,0 +1,1 @@
+export { ModalOcurrencias } from './ModalOcurrencias';
